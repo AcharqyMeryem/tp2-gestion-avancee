@@ -27,9 +27,6 @@ function ajouterapprenant() {
 
     champ.value = "";
 }
-
-
-// Fonction de suppression
 function supprimerapprenant(bouton) {
 
     bouton.parentElement.remove();
