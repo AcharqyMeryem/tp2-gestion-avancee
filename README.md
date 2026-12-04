@@ -1,4 +1,6 @@
-# Plateforme universitaire des apprenants
+<<<<<<< HEAD
+# Plateforme de gestion académique des apprenants
+>>>>>>> feature/modification-description
 Application web pour gérer une liste d'apprenants.
 Version : 1.0.0
 ## Fonctionnalités
