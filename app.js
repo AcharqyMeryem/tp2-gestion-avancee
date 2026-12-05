@@ -33,3 +33,4 @@ function supprimerapprenant(bouton) {
     bouton.parentElement.remove();
 
 }
+// commentaire inutile pour l'exercice
